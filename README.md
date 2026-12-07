@@ -2,7 +2,7 @@
 
 Self-directed business analysis case study on a full year of real point-of-sale data from a public dataset: **21,350 orders, 49,574 pizzas, ~$818K in revenue (2015)**. I worked it end to end the way a BA would: data, findings, process, requirements, testing and a recommendation.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](Images/Dashboard.png)
 
 ## The business question
 Where is the restaurant under pressure, where is it wasting money, and what should it change first?
@@ -31,7 +31,7 @@ Where is the restaurant under pressure, where is it wasting money, and what shou
 4. **Popularity isn't profitability.** The best seller by units (Big Meat, small) isn't a top-5 earner; 4 of 96 menu items sell fewer than 120 units a year.
 5. **Holidays drive the biggest days.** The two best revenue days were US Thanksgiving and the day after, so forecasts should follow the holiday, not the date.
 
-![Revenue heatmap by weekday and hour](images/heatmap.png)
+![Revenue heatmap by weekday and hour](Images/Heatmap.png)
 
 ## Recommendation
 | # | Recommendation | Owner | When |
@@ -44,23 +44,23 @@ Where is the restaurant under pressure, where is it wasting money, and what shou
 
 **Estimated impact:** about **$4,900 a year** (range $2,700–$7,100, ~0.6% of revenue), from protecting lunch orders and moving 130 weekend-lunch hours to dinner. The estimate is built on clearly labelled low / expected / high assumptions, and the changes cost almost nothing. The larger benefit is visibility: management currently cannot see whether the kitchen keeps up during its most valuable window.
 
-![Impact model](images/impact_model.png)
+![Impact model](Images/Impact%20Model.png)
 
 ## Process: as-is vs to-be
 **As-is** (assumed standard flow, to be validated by observing a shift):
-![As-is process](images/asis_process.png)
+![As-is process](Images/Pizza_AsIs_Process.png)
 
 **To-be** (green = new step, amber = changed step):
-![To-be process](images/tobe_process.png)
+![To-be process](Images/Pizza_ToBe_Process.png)
 
 ## Requirements and testing
 - **Jira backlog:** 2 epics, 5 user stories with testable acceptance criteria, prioritized with MoSCoW
 - **RTM:** traces each requirement from finding to stakeholder to objective to Jira story to UAT test. Building it exposed a gap: my first objective (measuring ticket times) had no story or test, so I added one and moved it into progress.
 - **UAT:** 6 test cases written from the acceptance criteria. Checking one against real data showed a 20% "heavy day" threshold would never trigger (the busiest day is only 19% above average), so the threshold was flagged for review before build.
 
-![Jira backlog](images/jira_backlog.png)
-![RTM](images/rtm.png)
-![UAT test cases](images/uat.png)
+![Jira backlog](Images/Jira%20Backlog.png)
+![RTM](Images/RTM.png)
+![UAT test cases](Images/UAT.png)
 
 ## Limitations
 - The data shows when demand spikes, not whether service actually broke: there are no ticket or wait times.
