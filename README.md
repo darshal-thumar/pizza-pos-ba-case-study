@@ -8,7 +8,7 @@ Self-directed business analysis case study on a full year of real point-of-sale 
 Where is the restaurant under pressure, where is it wasting money, and what should it change first?
 
 ## Data
-- **Source:** pos data
+- **Source:** [Maven Analytics, "Pizza Place Sales"](https://mavenanalytics.io/data-playground) (public dataset)
 - **Period:** January 1 – December 31, 2015
 - **Structure:** 4 related tables (orders, order details, pizzas, pizza types), loaded into MySQL with primary and foreign keys
 - The dataset does not include the restaurant's location, staffing, costs or wait times
@@ -16,13 +16,13 @@ Where is the restaurant under pressure, where is it wasting money, and what shou
 ## Approach
 | Step | Tools | Output |
 |---|---|---|
-| Structure and analyze the data | MySQL (JOINs, CASE, subqueries, CTEs) | [analysis.sql](sql/analysis.sql) |
-| Visualize and model | Excel (pivot tables, heatmap, SUMIFS, XLOOKUP, what-if model) | [Workbook](excel/Pizza_POS_Analysis_2015.xlsx) |
-| Frame the project | Confluence | [Project brief](docs/Project_Brief.pdf), [Stakeholder register](docs/Stakeholder_Register.pdf) |
+| Structure and analyze the data | MySQL (JOINs, CASE, subqueries, CTEs) | [analysis.sql](SQL/analysis.sql) |
+| Visualize and model | Excel (pivot tables, heatmap, SUMIFS, XLOOKUP, what-if model) | [Workbook](Excel/Pizza_Pos_Analysis.xlsx) |
+| Frame the project | Confluence | [Project brief](Docs/Project%20Brief.pdf), [Stakeholder register](Docs/Stakeholder%20Register.pdf) |
 | Map the process | BPMN swimlanes (draw.io) | As-is and to-be maps (below) |
 | Write and track requirements | Jira (Kanban), user stories with Given/When/Then criteria | 2 epics, 5 stories |
 | Trace and test | Excel | Requirements traceability matrix (RTM), 6 UAT test cases |
-| Recommend | Confluence | [One-page recommendation](docs/Recommendation.pdf) |
+| Recommend | Confluence | [One-page recommendation](Docs/Recommendation%20Lunch%20operations.pdf) |
 
 ## Key findings
 1. **Demand is concentrated.** 55% of orders arrive in 5 hours (12–2 PM and 5–8 PM). The 12–2 PM window alone drives **27% of annual revenue ($217,944)**, and earns about 3x more per hour than off-peak.
@@ -48,9 +48,11 @@ Where is the restaurant under pressure, where is it wasting money, and what shou
 
 ## Process: as-is vs to-be
 **As-is** (assumed standard flow, to be validated by observing a shift):
+
 ![As-is process](Images/Pizza_AsIs_Process.png)
 
 **To-be** (green = new step, amber = changed step):
+
 ![To-be process](Images/Pizza_ToBe_Process.png)
 
 ## Requirements and testing
@@ -59,7 +61,9 @@ Where is the restaurant under pressure, where is it wasting money, and what shou
 - **UAT:** 6 test cases written from the acceptance criteria. Checking one against real data showed a 20% "heavy day" threshold would never trigger (the busiest day is only 19% above average), so the threshold was flagged for review before build.
 
 ![Jira backlog](Images/Jira%20Backlog.png)
+
 ![RTM](Images/RTM.png)
+
 ![UAT test cases](Images/UAT.png)
 
 ## Limitations
@@ -67,6 +71,9 @@ Where is the restaurant under pressure, where is it wasting money, and what shou
 - No staffing, labour or food cost data, so the impact model relies on stated assumptions.
 - The process maps are an assumed standard flow and would be validated with staff.
 - One year of data; holiday effects should be checked against other years.
+
+## How I built this
+This is a self-directed practice project, not work for a real business. I used Claude (an AI assistant) as a coach: it explained BA methods, set practice exercises, provided worked examples and reviewed my drafts. I ran the SQL analysis and built the Excel workbook, dashboard and impact model; I wrote the project brief, stakeholder register, user stories, RTM, UAT cases and recommendation, with AI feedback. The as-is and to-be process maps and the organization of the SQL file were drafted by AI from my analysis and recommendations.
 
 ## Author
 **Darshal Thumar**, Computer Science (Honours) student, Algoma University
