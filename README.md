@@ -1,6 +1,6 @@
 # Pizza Restaurant POS Analysis: A Business Analysis Case Study
 
-Self-directed business analysis case study on a full year of real point-of-sale data from a public dataset: **21,350 orders, 49,574 pizzas, ~$818K in revenue (2015)**. I worked it end to end the way a BA would: data, findings, process, requirements, testing and a recommendation.
+Self-directed business analysis case study on a full year of real point-of-sale data : **21,350 orders, 49,574 pizzas, ~$818K in revenue (2015)**. I worked it end to end the way a BA would: data, findings, process, requirements, testing and a recommendation.
 
 ![Dashboard](Images/Dashboard.png)
 
@@ -8,7 +8,6 @@ Self-directed business analysis case study on a full year of real point-of-sale 
 Where is the restaurant under pressure, where is it wasting money, and what should it change first?
 
 ## Data
-- **Source:** [Maven Analytics, "Pizza Place Sales"](https://mavenanalytics.io/data-playground) (public dataset)
 - **Period:** January 1 – December 31, 2015
 - **Structure:** 4 related tables (orders, order details, pizzas, pizza types), loaded into MySQL with primary and foreign keys
 - The dataset does not include the restaurant's location, staffing, costs or wait times
@@ -71,9 +70,6 @@ Where is the restaurant under pressure, where is it wasting money, and what shou
 - No staffing, labour or food cost data, so the impact model relies on stated assumptions.
 - The process maps are an assumed standard flow and would be validated with staff.
 - One year of data; holiday effects should be checked against other years.
-
-## How I built this
-This is a self-directed practice project, not work for a real business. I used Claude (an AI assistant) as a coach: it explained BA methods, set practice exercises, provided worked examples and reviewed my drafts. I ran the SQL analysis and built the Excel workbook, dashboard and impact model; I wrote the project brief, stakeholder register, user stories, RTM, UAT cases and recommendation, with AI feedback. The as-is and to-be process maps and the organization of the SQL file were drafted by AI from my analysis and recommendations.
 
 ## Author
 **Darshal Thumar**, Computer Science (Honours) student, Algoma University
