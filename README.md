@@ -18,11 +18,11 @@ Where is the restaurant under pressure, where is it wasting money, and what shou
 |---|---|---|
 | Structure and analyze the data | MySQL (JOINs, CASE, subqueries, CTEs) | [analysis.sql](SQL/analysis.sql) |
 | Visualize and model | Excel (pivot tables, heatmap, SUMIFS, XLOOKUP, what-if model) | [Workbook](Excel/Pizza_Pos_Analysis.xlsx) |
-| Frame the project | Confluence | [Project brief](Docs/Project%20Brief.pdf), [Stakeholder register](Docs/Stakeholder%20Register.pdf) |
+| Frame the project | Confluence | [Project brief](Docs/Project%20Breif.pdf), [Stakeholder register](Docs/Stakeholder%20Register.pdf) |
 | Map the process | BPMN swimlanes (draw.io) | As-is and to-be maps (below) |
 | Write and track requirements | Jira (Kanban), user stories with Given/When/Then criteria | 2 epics, 5 stories |
 | Trace and test | Excel | Requirements traceability matrix (RTM), 6 UAT test cases |
-| Recommend | Confluence | [One-page recommendation](Docs/Recommendation%20Lunch%20operations.pdf) |
+| Recommend | Confluence | [One-page recommendation](Docs/Recommendation%20Lunch%20operation.pdf) |
 
 ## Key findings
 1. **Demand is concentrated.** 55% of orders arrive in 5 hours (12–2 PM and 5–8 PM). The 12–2 PM window alone drives **27% of annual revenue ($217,944)**, and earns about 3x more per hour than off-peak.
